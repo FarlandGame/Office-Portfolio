@@ -1,0 +1,98 @@
+{
+  "supplied_checksums": {
+    "DATA_REFRESH_README.txt": true,
+    "NOVA_TECH_Annual_Performance_Report_2026_V4.docx": true,
+    "NOVA_TECH_Annual_Performance_Report_2026_V4.pdf": true,
+    "NOVA_TECH_Final_QA_Report.pdf": true,
+    "NOVA_TECH_Master_Data_2026.xlsx": true,
+    "NOVA_TECH_Professional_Report_Template.dotx": true,
+    "NOVA_TECH_Word_Engineering_Case_Study.pdf": true,
+    "Refresh_Charts.cmd": true,
+    "Sync_Report_Charts.ps1": true,
+    "راهنمای نسخه نهایی.txt": true
+  },
+  "zip_crc": null,
+  "zip_contents": {
+    "Final/DATA_REFRESH_README.txt": true,
+    "Final/NOVA_TECH_Annual_Performance_Report_2026_V4.docx": true,
+    "Final/NOVA_TECH_Annual_Performance_Report_2026_V4.pdf": true,
+    "Final/NOVA_TECH_Final_QA_Report.pdf": true,
+    "Final/NOVA_TECH_Master_Data_2026.xlsx": true,
+    "Final/NOVA_TECH_Professional_Report_Template.dotx": true,
+    "Final/NOVA_TECH_Word_Engineering_Case_Study.pdf": true,
+    "Final/Refresh_Charts.cmd": true,
+    "Final/SHA256SUMS.json": true,
+    "Final/Sync_Report_Charts.ps1": true,
+    "Final/راهنمای نسخه نهایی.txt": true
+  },
+  "zip_full_match": {
+    "Final/DATA_REFRESH_README.txt": true,
+    "Final/NOVA_TECH_Annual_Performance_Report_2026_V4.docx": true,
+    "Final/NOVA_TECH_Annual_Performance_Report_2026_V4.pdf": true,
+    "Final/NOVA_TECH_Final_QA_Report.pdf": true,
+    "Final/NOVA_TECH_Master_Data_2026.xlsx": true,
+    "Final/NOVA_TECH_Professional_Report_Template.dotx": true,
+    "Final/NOVA_TECH_Word_Engineering_Case_Study.pdf": true,
+    "Final/QA_Records/accessibility_review.json": true,
+    "Final/QA_Records/chart_data_map.json": true,
+    "Final/QA_Records/final_audit.json": true,
+    "Final/QA_Records/layout_warning_review.json": true,
+    "Final/QA_Records/native_report_tests.json": true,
+    "Final/QA_Records/synchronization_roundtrip.json": true,
+    "Final/QA_Records/template_acceptance.json": true,
+    "Final/QA_Records/template_acceptance_native_final.json": true,
+    "Final/QA_Records/workbook_validation.json": true,
+    "Final/Refresh_Charts.cmd": true,
+    "Final/SHA256SUMS.json": true,
+    "Final/Sync_Report_Charts.ps1": true,
+    "Final/راهنمای نسخه نهایی.txt": true
+  },
+  "template": {
+    "controls": 40,
+    "mapped_controls": 38,
+    "mapping_xpaths": [
+      "/nt:report[1]/nt:author[1]",
+      "/nt:report[1]/nt:company[1]",
+      "/nt:report[1]/nt:period[1]",
+      "/nt:report[1]/nt:status[1]",
+      "/nt:report[1]/nt:title[1]",
+      "/nt:report[1]/nt:version[1]",
+      "/nt:report[1]/nt:year[1]"
+    ],
+    "external_relationships": []
+  },
+  "grouped_diagrams": 13,
+  "field_types": {
+    "TOC": 3,
+    "PAGEREF": 35,
+    "SEQ": 14,
+    "REF": 7,
+    "DOCPROPERTY": 34,
+    "STYLEREF": 9
+  },
+  "workbook_sheets": [
+    "Financial_2024_2026",
+    "Quarterly_Revenue",
+    "Business_Divisions",
+    "Geographic_Revenue",
+    "Operating_Expenses",
+    "Customer_Metrics",
+    "Workforce_Metrics",
+    "Validation_Checks"
+  ],
+  "workbook_formula_cells": 130,
+  "workbook_external_links": [],
+  "pdf": {
+    "pages": 24,
+    "bookmarks": 38,
+    "links": 44,
+    "internal_links": 44,
+    "landscape_pages": [
+      16,
+      22
+    ]
+  },
+  "source_files_unchanged": true,
+  "temporary_office_locks_excluded": true,
+  "originals_rechecked": "2026-11-28"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "engine": "Microsoft Word 2021 Accessibility Assistant",
+  "message": "Looks good! No issues found.",
+  "review_date": "2026-11-21",
+  "structural_generic_table_warnings": 13,
+  "classified_as_layout": 13,
+  "native_findings": 0
+}

@@ -1,0 +1,427 @@
+{
+  "status": "PASS",
+  "approved_baseline_data_unchanged": true,
+  "charts": 10,
+  "chart_cached_values_unchanged": {
+    "word/charts/chart4.xml": true,
+    "word/charts/chart5.xml": true,
+    "word/charts/chart6.xml": true,
+    "word/charts/chart7.xml": true,
+    "word/charts/chart8.xml": true,
+    "word/charts/chart9.xml": true,
+    "word/charts/chart10.xml": true,
+    "word/charts/chart1.xml": true,
+    "word/charts/chart2.xml": true,
+    "word/charts/chart3.xml": true
+  },
+  "embedded_workbooks": 10,
+  "embedded_values_unchanged": {
+    "word/embeddings/Microsoft_Excel_Worksheet2.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet3.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet4.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet5.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet6.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet7.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet8.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet9.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet.xlsx": true,
+    "word/embeddings/Microsoft_Excel_Worksheet1.xlsx": true
+  },
+  "sections": 10,
+  "grouped_editable_diagrams": 13,
+  "tables": [
+    {
+      "id": 1,
+      "role": "data",
+      "nested": false,
+      "label": "DOCUMENT INFORMATIONDETAIL",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 2,
+      "role": "layout",
+      "nested": false,
+      "label": "$22.4MREVENUE+33.3% vs 202518.3%OPERATING MARGIN+2.2 percentage points$3.1MNET PROFIT+$1.0M vs 2025",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 3,
+      "role": "layout",
+      "nested": false,
+      "label": "Cloud foundationsModernize enterprise platforms and operate dependable cloud environments. Teams pla",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 4,
+      "role": "layout",
+      "nested": false,
+      "label": "Project-based deliveryArchitecture, modernization and implementation are scoped around agreed delive",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 5,
+      "role": "layout",
+      "nested": false,
+      "label": "$22.4MFINANCIAL / REVENUE+33.3% year over year$4.1MFINANCIAL / OPERATING PROFIT18.3% operating margi",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 6,
+      "role": "layout",
+      "nested": false,
+      "label": "COMPARISON20252026Gross margin60.1%62.1%Operating margin16.1%18.3%Net margin12.5%13.8%",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 7,
+      "role": "data",
+      "nested": true,
+      "label": "COMPARISON20252026",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 8,
+      "role": "data",
+      "nested": false,
+      "label": "USD MILLIONS202420252026",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 9,
+      "role": "layout",
+      "nested": false,
+      "label": "Growth and profitabilityRevenue increased 80.6% from 2024 to 2026. Net profit rose from $1.3M to $3.",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 10,
+      "role": "data",
+      "nested": false,
+      "label": "USD MILLIONS20252026YOY GROWTH",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 11,
+      "role": "data",
+      "nested": false,
+      "label": "DIVISIONREVENUE ($M)SHARE",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 12,
+      "role": "data",
+      "nested": false,
+      "label": "REGIONREVENUE ($M)SHARE",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 13,
+      "role": "layout",
+      "nested": false,
+      "label": "Figure 7A  |  Revenue to Net Profit18.3%OPERATING MARGIN+2.2 percentage points vs 2025Gross profit g",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 14,
+      "role": "layout",
+      "nested": false,
+      "label": "Figure 7B  |  Three-Year Financial ComparisonFigure 7C  |  Operating Expense DistributionOPERATING E",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 15,
+      "role": "data",
+      "nested": true,
+      "label": "OPERATING EXPENSE$M",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 16,
+      "role": "layout",
+      "nested": false,
+      "label": "94.8%CUSTOMER RETENTION5.2% churnNPS 52Simulated relationship measures",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 17,
+      "role": "layout",
+      "nested": false,
+      "label": "Specialist depthThe CTO aligns cloud, AI and data engineering, and platform architecture. Shared arc",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 18,
+      "role": "layout",
+      "nested": false,
+      "label": "+44ADDITIONAL EMPLOYEES31.0% year-over-yearheadcount growth",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 19,
+      "role": "layout",
+      "nested": false,
+      "label": "Technical developmentTeams share architecture decisions, operational lessons and peer review. Traini",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 20,
+      "role": "data",
+      "nested": false,
+      "label": "Risk CategoryExample RiskLikelihoodImpactMitigationOwner",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 21,
+      "role": "layout",
+      "nested": false,
+      "label": "LIKELIHOOD \u2191  /  IMPACT \u2192HighMediumHighHighMediumLowDeliveryCyber / OpsLowLowLowCommercialLowMediumH",
+      "header": false,
+      "description_present": true
+    },
+    {
+      "id": 22,
+      "role": "diagram",
+      "nested": false,
+      "label": "STRATEGIC SWOT / FICTIONAL PLANNING SCENARIO",
+      "header": true,
+      "description_present": false
+    },
+    {
+      "id": 23,
+      "role": "data",
+      "nested": false,
+      "label": "WORKSTREAM / OWNERDELIVERABLE SEQUENCECROSS-STREAM DEPENDENCYSUCCESS INDICATOR",
+      "header": true,
+      "description_present": false
+    }
+  ],
+  "table_roles": {
+    "data": 9,
+    "layout": 13,
+    "diagram": 1
+  },
+  "field_counts": {
+    "TOC": 3,
+    "PAGEREF": 35,
+    "REF": 7,
+    "unknown": 1,
+    "DOCPROPERTY": 34,
+    "SEQ": 14,
+    "PAGE": 9,
+    "STYLEREF": 9
+  },
+  "main_controls": 0,
+  "template_controls": 40,
+  "template_mapped_controls": 38,
+  "template_tags": {
+    "NT_COMPANY": 21,
+    "NT_TITLE": 2,
+    "NT_YEAR": 11,
+    "NT_PERIOD": 1,
+    "NT_STATUS": 1,
+    "NT_VERSION": 1,
+    "NT_AUTHOR": 1,
+    "NT_EXECUTIVE_AGENDA": 1,
+    "NT_STRATEGIC_INTERPRETATION": 1
+  },
+  "privacy": {
+    "NOVA_TECH_Annual_Performance_Report_2026_V4.docx": {
+      "identifier_hits": [],
+      "external_relationships": [],
+      "macro_free": true
+    },
+    "NOVA_TECH_Master_Data_2026.xlsx": {
+      "identifier_hits": [],
+      "external_relationships": [],
+      "macro_free": true
+    },
+    "NOVA_TECH_Professional_Report_Template.dotx": {
+      "identifier_hits": [],
+      "external_relationships": [],
+      "macro_free": true
+    }
+  },
+  "pdf": {
+    "pages": 24,
+    "bookmarks": 38,
+    "internal_links": 44,
+    "page_labels": [
+      {
+        "physical": 1,
+        "last_line": "2026",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 2,
+        "last_line": "i",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 3,
+        "last_line": "ii",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 4,
+        "last_line": "iii",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 5,
+        "last_line": "iv",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 6,
+        "last_line": "1",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 7,
+        "last_line": "2",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 8,
+        "last_line": "3",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 9,
+        "last_line": "4",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 10,
+        "last_line": "5",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 11,
+        "last_line": "6",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 12,
+        "last_line": "7",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 13,
+        "last_line": "8",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 14,
+        "last_line": "9",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 15,
+        "last_line": "10",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 16,
+        "last_line": "11",
+        "width": 841.9,
+        "height": 595.2
+      },
+      {
+        "physical": 17,
+        "last_line": "12",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 18,
+        "last_line": "13",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 19,
+        "last_line": "14",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 20,
+        "last_line": "15",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 21,
+        "last_line": "16",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 22,
+        "last_line": "17",
+        "width": 841.9,
+        "height": 595.2
+      },
+      {
+        "physical": 23,
+        "last_line": "18",
+        "width": 595.2,
+        "height": 841.9
+      },
+      {
+        "physical": 24,
+        "last_line": "Solutions",
+        "width": 595.2,
+        "height": 841.9
+      }
+    ],
+    "metadata": {
+      "/Title": "NOVA TECH \u2014 Annual Performance Report 2026",
+      "/Author": "Portfolio Editorial Studio",
+      "/Subject": "Hypothetical full-year corporate portfolio case study",
+      "/Keywords": "fictional; annual report; 2026; enterprise technology; portfolio",
+      "/Creator": "Microsoft\u00ae Word 2021",
+      "/CreationDate": "D:20261121104925+03'30'",
+      "/ModDate": "D:20261121104925+03'30'",
+      "/Producer": "Microsoft\u00ae Word 2021"
+    }
+  },
+  "hidden_runs": 0,
+  "tracked_changes": 0
+}

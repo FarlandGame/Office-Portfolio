@@ -1,0 +1,21 @@
+{
+    "final_master_checks":  25,
+    "restored_saved_reopened_values":  [
+                                           3.5,
+                                           2.3
+                                       ],
+    "charts_per_run":  10,
+    "published_input_unchanged":  true,
+    "invalid_master_rejected":  true,
+    "invalid_output_created":  false,
+    "restored_master_checks":  25,
+    "status":  "PASS",
+    "invalid_master_checks":  24,
+    "engine":  "Native Microsoft Word and Excel",
+    "changed_master_checks":  25,
+    "changed_saved_reopened_values":  [
+                                          3.6,
+                                          2.2
+                                      ],
+    "output_scope":  "Embedded charts; review-copy only, tables and narrative require reconciliation"
+}

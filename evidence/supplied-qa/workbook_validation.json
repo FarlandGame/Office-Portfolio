@@ -1,0 +1,21 @@
+{
+  "sheets": [
+    "Financial_2024_2026",
+    "Quarterly_Revenue",
+    "Business_Divisions",
+    "Geographic_Revenue",
+    "Operating_Expenses",
+    "Customer_Metrics",
+    "Workforce_Metrics",
+    "Validation_Checks"
+  ],
+  "checks": 25,
+  "all_pass": true,
+  "recalculation": {
+    "baseline_margin": 0.6205357142857143,
+    "edited_margin": 0.6043478260869566,
+    "failures_on_temporary_edit": 8,
+    "restored_revenue": 22.4
+  },
+  "error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

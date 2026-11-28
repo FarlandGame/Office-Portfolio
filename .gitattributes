@@ -1,0 +1,9 @@
+* text=auto
+*.md text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.pdf binary
+*.jpg binary
+*.png binary
+evidence/supplied-SHA256SUMS.json -text
+evidence/supplied-qa/** -text

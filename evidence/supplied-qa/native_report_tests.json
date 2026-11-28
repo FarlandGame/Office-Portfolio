@@ -1,0 +1,494 @@
+{
+    "status":  "PASS",
+    "charts":  [
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Revenue"
+                                    ],
+                                    [
+                                        "2025",
+                                        16.8
+                                    ],
+                                    [
+                                        "2026",
+                                        22.4
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Revenue",
+                                          "values":  [
+                                                         16.8,
+                                                         22.4
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  1
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Revenue"
+                                    ],
+                                    [
+                                        "2024",
+                                        12.4
+                                    ],
+                                    [
+                                        "2025",
+                                        16.8
+                                    ],
+                                    [
+                                        "2026",
+                                        22.4
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Revenue",
+                                          "values":  [
+                                                         12.4,
+                                                         16.8,
+                                                         22.4
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  2
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "2025",
+                                        "2026"
+                                    ],
+                                    [
+                                        "Q1",
+                                        3.6,
+                                        4.8
+                                    ],
+                                    [
+                                        "Q2",
+                                        4,
+                                        5.2
+                                    ],
+                                    [
+                                        "Q3",
+                                        4.3,
+                                        5.8
+                                    ],
+                                    [
+                                        "Q4",
+                                        4.9,
+                                        6.6
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "2025",
+                                          "values":  [
+                                                         3.6,
+                                                         4,
+                                                         4.3,
+                                                         4.9
+                                                     ]
+                                      },
+                                      {
+                                          "name":  "2026",
+                                          "values":  [
+                                                         4.8,
+                                                         5.2,
+                                                         5.8,
+                                                         6.6
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  3
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Revenue"
+                                    ],
+                                    [
+                                        "Cloud Infrastructure",
+                                        9.6
+                                    ],
+                                    [
+                                        "AI \u0026 Data Solutions",
+                                        7.2
+                                    ],
+                                    [
+                                        "Cybersecurity",
+                                        5.6
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Revenue",
+                                          "values":  [
+                                                         9.6,
+                                                         7.2,
+                                                         5.6
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  4
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "2026 revenue"
+                                    ],
+                                    [
+                                        "Europe",
+                                        10.2
+                                    ],
+                                    [
+                                        "North America",
+                                        7.8
+                                    ],
+                                    [
+                                        "Asia-Pacific",
+                                        4.4
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "2026 revenue",
+                                          "values":  [
+                                                         10.2,
+                                                         7.8,
+                                                         4.4
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  5
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Floating base",
+                                        "Totals",
+                                        "Deductions"
+                                    ],
+                                    [
+                                        "Revenue",
+                                        0,
+                                        22.4,
+                                        0
+                                    ],
+                                    [
+                                        "Cost of\nservices",
+                                        13.9,
+                                        0,
+                                        8.5
+                                    ],
+                                    [
+                                        "Gross\nprofit",
+                                        0,
+                                        13.9,
+                                        0
+                                    ],
+                                    [
+                                        "Operating\nexpenses",
+                                        4.1,
+                                        0,
+                                        9.8
+                                    ],
+                                    [
+                                        "Operating\nprofit",
+                                        0,
+                                        4.1,
+                                        0
+                                    ],
+                                    [
+                                        "Other costs\n\u0026 taxes",
+                                        3.1,
+                                        0,
+                                        1
+                                    ],
+                                    [
+                                        "Net\nprofit",
+                                        0,
+                                        3.1,
+                                        0
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Floating base",
+                                          "values":  [
+                                                         0,
+                                                         13.9,
+                                                         0,
+                                                         4.1,
+                                                         0,
+                                                         3.1,
+                                                         0
+                                                     ]
+                                      },
+                                      {
+                                          "name":  "Totals",
+                                          "values":  [
+                                                         22.4,
+                                                         0,
+                                                         13.9,
+                                                         0,
+                                                         4.1,
+                                                         0,
+                                                         3.1
+                                                     ]
+                                      },
+                                      {
+                                          "name":  "Deductions",
+                                          "values":  [
+                                                         0,
+                                                         8.5,
+                                                         0,
+                                                         9.8,
+                                                         0,
+                                                         1,
+                                                         0
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  6
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Revenue",
+                                        "Gross profit",
+                                        "Operating profit"
+                                    ],
+                                    [
+                                        "2024",
+                                        12.4,
+                                        7.1,
+                                        1.7
+                                    ],
+                                    [
+                                        "2025",
+                                        16.8,
+                                        10.1,
+                                        2.7
+                                    ],
+                                    [
+                                        "2026",
+                                        22.4,
+                                        13.9,
+                                        4.1
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Revenue",
+                                          "values":  [
+                                                         12.4,
+                                                         16.8,
+                                                         22.4
+                                                     ]
+                                      },
+                                      {
+                                          "name":  "Gross profit",
+                                          "values":  [
+                                                         7.1,
+                                                         10.1,
+                                                         13.9
+                                                     ]
+                                      },
+                                      {
+                                          "name":  "Operating profit",
+                                          "values":  [
+                                                         1.7,
+                                                         2.7,
+                                                         4.1
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  7
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Operating expenses"
+                                    ],
+                                    [
+                                        "R\u0026D",
+                                        3.5
+                                    ],
+                                    [
+                                        "Sales",
+                                        2.3
+                                    ],
+                                    [
+                                        "Marketing",
+                                        2.2
+                                    ],
+                                    [
+                                        "G\u0026A",
+                                        1.8
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Operating expenses",
+                                          "values":  [
+                                                         3.5,
+                                                         2.3,
+                                                         2.2,
+                                                         1.8
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  8
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Active customers"
+                                    ],
+                                    [
+                                        "2025",
+                                        310
+                                    ],
+                                    [
+                                        "2026",
+                                        420
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Active customers",
+                                          "values":  [
+                                                         310,
+                                                         420
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  9
+                   },
+                   {
+                       "worksheet":  "Sheet1",
+                       "data":  [
+                                    [
+                                        null,
+                                        "Employees"
+                                    ],
+                                    [
+                                        "2025",
+                                        142
+                                    ],
+                                    [
+                                        "2026",
+                                        186
+                                    ]
+                                ],
+                       "editor_opened":  true,
+                       "workbook_name":  "Chart in Microsoft Word",
+                       "series":  [
+                                      {
+                                          "name":  "Employees",
+                                          "values":  [
+                                                         142,
+                                                         186
+                                                     ]
+                                      }
+                                  ],
+                       "alt_description_present":  true,
+                       "index":  10
+                   }
+               ],
+    "engine":  "Microsoft Word 16.0",
+    "tests":  {
+                  "chart_edit_redraw":  {
+                                            "edited_value":  23,
+                                            "restored_value":  22.4,
+                                            "pass":  true,
+                                            "observed_value":  23
+                                        },
+                  "docproperty_update":  {
+                                             "instances_checked":  20,
+                                             "pass":  true,
+                                             "restored":  true,
+                                             "method":  "Changed the custom-property payload in a duplicate, then refreshed all fields in native Word"
+                                         },
+                  "save_reopen":  {
+                                      "pages":  24,
+                                      "charts":  10,
+                                      "pass":  true,
+                                      "field_errors":  false,
+                                      "reopened_chart_value":  22.4
+                                  },
+                  "editing_resilience":  {
+                                             "restored_pages":  24,
+                                             "temporary_paragraph_removed":  true,
+                                             "pass":  true,
+                                             "heading_restored":  true,
+                                             "temporary_paragraph_pages":  25,
+                                             "heading_toc_update":  true
+                                         },
+                  "style_propagation":  {
+                                            "paragraphs_updated":  83,
+                                            "paragraphs_checked":  83,
+                                            "restored":  true,
+                                            "pass":  true
+                                        },
+                  "master_workbook_native_recalculation":  {
+                                                               "changed_check_status":  "FAIL",
+                                                               "changed_margin":  0.60434782608695659,
+                                                               "baseline_margin":  0.6205357142857143,
+                                                               "restored":  true,
+                                                               "checks_passed":  25
+                                                           }
+              },
+    "limitations":  [
+                        "The host COM adapter could not address Office CustomDocumentProperties.Item by name. Property refresh was tested using an OOXML property edit followed by native Word field updates."
+                    ]
+}

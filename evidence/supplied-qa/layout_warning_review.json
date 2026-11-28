@@ -1,0 +1,62 @@
+{
+  "structural_generic_warnings": 13,
+  "warnings_kind": "table_no_header_row",
+  "reviewed_layout_table_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    21
+  ],
+  "data_and_diagram_headers": [
+    {
+      "table": 1,
+      "header": true
+    },
+    {
+      "table": 7,
+      "header": true
+    },
+    {
+      "table": 8,
+      "header": true
+    },
+    {
+      "table": 10,
+      "header": true
+    },
+    {
+      "table": 11,
+      "header": true
+    },
+    {
+      "table": 12,
+      "header": true
+    },
+    {
+      "table": 15,
+      "header": true
+    },
+    {
+      "table": 20,
+      "header": true
+    },
+    {
+      "table": 22,
+      "header": true
+    },
+    {
+      "table": 23,
+      "header": true
+    }
+  ],
+  "resolution": "Reviewed as layout containers; do not insert artificial column headers. Native Word checker reviewed independently."
+}

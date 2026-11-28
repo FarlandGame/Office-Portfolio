@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "engine": "Microsoft Word 16.0",
+  "created_from_genuine_dotx": true,
+  "identity_bindings": {
+    "NT_COMPANY": {
+      "instances": 21,
+      "value": "NOVA REUSE",
+      "pass": true
+    },
+    "NT_YEAR": {
+      "instances": 11,
+      "value": "2027",
+      "pass": true
+    },
+    "NT_TITLE": {
+      "instances": 2,
+      "value": "Annual Delivery Review",
+      "pass": true
+    },
+    "NT_PERIOD": {
+      "instances": 1,
+      "value": "January 1 - December 31, 2027",
+      "pass": true
+    },
+    "NT_VERSION": {
+      "instances": 1,
+      "value": "TEST 1.0",
+      "pass": true
+    },
+    "NT_AUTHOR": {
+      "instances": 1,
+      "value": "Template Acceptance Studio",
+      "pass": true
+    },
+    "NT_STATUS": {
+      "instances": 1,
+      "value": "Fictional reuse test",
+      "pass": true
+    }
+  },
+  "new_heading_toc": true,
+  "new_table_caption_list": true,
+  "generated_docx_saved": true,
+  "generated_pdf_pages": 24,
+  "numbering_roman_i_iv_then_arabic": true,
+  "field_errors": false,
+  "saved_docx_reopened": true,
+  "note": "Native Word opened the generated DOCX successfully in a separate reopen check."
+}
