@@ -6,4 +6,7 @@ Published for portfolio viewing and inspection. No additional reuse license is g
 
 Original deliverables are preserved without edits. JPEG previews are rasterizations of the supplied PDFs. Localized promotional layouts are separate from the original English report. Supplied QA records are identified as supplied evidence. Publication-review checks are separate.
 
-This repository currently demonstrates Word with supporting Excel and PowerShell files; it does not claim projects for every Office application.
+
+## PowerPoint presentations
+
+The Value of Knowledge and Applied Modern Technologies credit Bardiya and Armiya Alizadeh (Kabir). The early work The Benefits of Being a Cow credits Bardiya for the presentation. The original source of the satire is uncertain. The distributed copy omits the embedded music track. Contemporary release copies remove private email metadata.
