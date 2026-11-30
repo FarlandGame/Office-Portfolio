@@ -16,6 +16,12 @@
 
 [全24ページを見る](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/gallery.ja.md) · [完全な原本パッケージ · ZIP · 6.80 MB](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip) · [検証資料とファイル整合性](https://github.com/FarlandGame/Office-Portfolio/blob/main/evidence/README.md)
 
+## [ICTアトラス · 対話型HTML教材](../projects/ict-module-02/README.md)
+
+[![ICTアトラス · 対話型HTML教材](../docs/projects/ict-module-02/cover.webp)](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
+[英語版を開く](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en) · [فارسی](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa) · [English](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
 <!-- POWERPOINT_START -->
 
 ## [PowerPoint 資料 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/ja.md)

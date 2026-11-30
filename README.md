@@ -16,6 +16,12 @@ A three-week Word project with a 24-page report, ten native charts, a reusable t
 
 [Browse all 24 report pages](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/gallery.en.md) · [Complete original package · ZIP · 6.80 MB](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip) · [Evidence and file integrity](https://github.com/FarlandGame/Office-Portfolio/blob/main/evidence/README.md)
 
+## [ICT Atlas · Interactive HTML lesson](projects/ict-module-02/README.md)
+
+[![ICT Atlas · Interactive HTML lesson](docs/projects/ict-module-02/cover.webp)](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
+[Play in English](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en) · [فارسی](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa)
+
 <!-- POWERPOINT_START -->
 
 ## [PowerPoint presentations 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/en.md)

@@ -16,6 +16,12 @@
 
 [دیدن هر ۲۴ صفحهٔ گزارش](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/gallery.fa.md) · [بستهٔ کامل اصلی · ZIP · حدود ۶٫۸ مگابایت](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip) · [شواهد و سلامت فایل‌ها](https://github.com/FarlandGame/Office-Portfolio/blob/main/evidence/README.md)
 
+## [اطلس فاوا · ارائهٔ تعاملی HTML](../projects/ict-module-02/README.md)
+
+[![اطلس فاوا · ارائهٔ تعاملی HTML](../docs/projects/ict-module-02/cover.webp)](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa)
+
+[اجرای ارائهٔ فارسی](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa) · [English](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
 <!-- POWERPOINT_START -->
 
 ## [ارائه‌های پاورپوینت 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/fa.md)

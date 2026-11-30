@@ -16,6 +16,12 @@
 
 [Посмотреть все 24 страницы](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/gallery.ru.md) · [Полный исходный комплект · ZIP · 6,80 МБ](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip) · [Доказательства и целостность файлов](https://github.com/FarlandGame/Office-Portfolio/blob/main/evidence/README.md)
 
+## [Атлас ИКТ · Интерактивная HTML-презентация](../projects/ict-module-02/README.md)
+
+[![Атлас ИКТ · Интерактивная HTML-презентация](../docs/projects/ict-module-02/cover.webp)](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
+[Открыть на английском](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en) · [فارسی](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa) · [English](https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en)
+
 <!-- POWERPOINT_START -->
 
 ## [Презентации PowerPoint 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/ru.md)

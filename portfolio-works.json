@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "ict-module-02",
+      "display": true,
+      "type": "office",
+      "status": "published",
+      "title": {
+        "fa": "اطلس فاوا · پودمان دوم",
+        "en": "ICT Atlas · Module Two",
+        "ja": "ICTアトラス · 第2モジュール",
+        "ru": "Атлас ИКТ · Модуль 2"
+      },
+      "summary": {
+        "fa": "سفارش یک میز را از پیام مشتری تا تحویل در ۲۲ بخش تعاملی دنبال کنید. دمای دستگاه و رطوبت گلخانه را تغییر دهید و با دسترسی‌های شبکه کار کنید. ارائه به فارسی و انگلیسی، همراه با روایت فارسی و متن روایت در هر دو زبان.",
+        "en": "Follow a desk order from a customer’s phone to the workshop across 22 interactive scenes. Adjust temperature and soil moisture, compare network roles and review five questions. Persian and English text with original Persian narration.",
+        "ja": "机の注文を題材に、依頼から納品までを22の対話型シーンでたどる授業。温度や土壌水分を調整し、利用者ごとのネットワーク権限を比較できる。本文と音声原稿はペルシャ語・英語、音声はペルシャ語。",
+        "ru": "Проследите путь заказа стола от сообщения клиента до мастерской в 22 интерактивных сценах. Меняйте температуру и влажность почвы, сравнивайте права доступа. Текст на персидском и английском, озвучивание на персидском."
+      },
+      "role": {
+        "fa": "بردیا سازندهٔ اصلی HTML بود. اشکان و امیرحسین در ساخت کمک کردند. اجرای کلاسی با بردیا، ارمیا، اشکان و امیرحسین بود.",
+        "en": "Bardiya led HTML development with help from Ashkan and Amir Hossein. Bardiya, Armiya, Ashkan and Amir Hossein presented together.",
+        "ja": "HTML制作はバルディヤが主担当。アシュカンとアミール・ホセインが制作に協力し、アルミヤを含む4人が発表した。",
+        "ru": "Бардия отвечал за разработку HTML, Ашкан и Амир Хосейн помогали с созданием. На уроке выступали вчетвером вместе с Армией."
+      },
+      "collaborators": [
+        "Armiya Alizadeh (Kabir)",
+        "Ashkan Mohammad Alipour",
+        "Amir Hossein Sadegh"
+      ],
+      "preview": "docs/projects/ict-module-02/cover.webp",
+      "alt": {
+        "fa": "جلد اطلس فاوا با تصویر آنتن سهموی و عنوان فارسی و انگلیسی",
+        "en": "ICT Atlas cover with a parabolic antenna and the Persian and English titles",
+        "ja": "パラボラアンテナとペルシャ語・英語の題名を配したICTアトラスの表紙",
+        "ru": "Обложка атласа ИКТ с параболической антенной и названием на двух языках"
+      },
+      "page": "projects/ict-module-02/README.md",
+      "play": {
+        "fa": "https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=fa",
+        "en": "https://farlandgame.github.io/Office-Portfolio/projects/ict-module-02/?lang=en"
+      },
+      "related": [],
+      "created": "2026-11-30",
+      "published": "2026-11-30"
+    }
+  ]
+}
